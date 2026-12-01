@@ -1,0 +1,10 @@
+imbalanced-learn
+joblib
+matplotlib
+numpy
+pandas
+pillow
+scikit-learn>=1.2
+seaborn
+shap
+tensorflow

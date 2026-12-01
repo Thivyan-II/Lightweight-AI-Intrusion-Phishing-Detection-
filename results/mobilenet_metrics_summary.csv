@@ -1,0 +1,2 @@
+Model,Accuracy (%),Precision,Recall,F1-Score,AUC
+MobileNetV2 (Phishing),64.85,0.6622,0.5976,0.6282,0.644

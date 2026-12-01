@@ -1,0 +1,5 @@
+Dataset,Model,Accuracy (%),Precision,Recall,F1-Score,AUC
+UNSW_NB15,Baseline RF (Imbalanced),91.03,0.8951,0.9038,0.8994,0.976
+UNSW_NB15,Rebalanced RF (SMOTE + Cost-Sensitive),90.93,0.8908,0.9068,0.8987,0.9751
+CICIDS2017,Baseline RF (Imbalanced),99.77,0.9941,0.9921,0.9931,0.9995
+CICIDS2017,Rebalanced RF (SMOTE + Cost-Sensitive),99.8,0.996,0.9921,0.9941,0.9986
